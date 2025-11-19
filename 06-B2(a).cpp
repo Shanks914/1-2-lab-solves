@@ -1,4 +1,7 @@
-/*1. Design a polymorphic tax system where different taxpayer categories compute taxes differently. Each taxpayer is either Salaried (S) or Business (B), with Salaried paying 10% tax if income > 300,000 else 0, and Business always paying 15%. Input: Number of taxpayers n, followed by n lines containing type and income. Output: Payable tax for each taxpayer (2 decimal places).*/
+/*1. Design a polymorphic tax system where different taxpayer categories compute taxes differently.
+Each taxpayer is either Salaried (S) or Business (B), with Salaried paying 10% tax if income > 300,000 else 0, and Business always paying 15%.
+Input: Number of taxpayers n, followed by n lines containing type and income.
+Output: Payable tax for each taxpayer (2 decimal places).*/
 #include<bits/stdc++.h>
 using namespace std;
 class Tax{
@@ -50,4 +53,5 @@ int main()
         cout<<tx[i]->compute()<<endl;
         delete tx[i];
     }
+
 }
